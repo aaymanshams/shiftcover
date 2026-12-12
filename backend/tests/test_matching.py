@@ -216,8 +216,9 @@ def test_credential_expiring_during_overnight_shift():
 
 
 def test_both_credentials_reported():
-    failures = check_all(cg(cpr_expires=date(2025, 1, 1), tb_expires=date(2025, 1, 1)),
-                         TUE_MORNING, POLICY)
+    failures = check_all(
+        cg(cpr_expires=date(2025, 1, 1), tb_expires=date(2025, 1, 1)), TUE_MORNING, POLICY
+    )
     assert "CPR" in failures[0].detail and "TB" in failures[0].detail
 
 
@@ -233,7 +234,9 @@ def hours_block(first_id, hours, day=2):
     blocks, remaining, d = [], hours, day
     while remaining > 0:
         h = min(8, remaining)
-        blocks.append(booked(first_id + len(blocks), local(2026, 3, d, 8), local(2026, 3, d, 8 + h)))
+        blocks.append(
+            booked(first_id + len(blocks), local(2026, 3, d, 8), local(2026, 3, d, 8 + h))
+        )
         remaining -= h
         d += 1
     return blocks
@@ -264,8 +267,9 @@ def test_previous_week_hours_do_not_count():
 def test_shift_crossing_week_boundary_split_between_weeks():
     # Sunday 2026-03-01 20:00 -> Monday 2026-03-02 04:00: 4h in each week.
     sun_night = shift(local(2026, 3, 1, 20), local(2026, 3, 2, 4))
-    week1_full = [booked(10 + i, local(2026, 2, 23 + i, 8), local(2026, 2, 23 + i, 16))
-                  for i in range(4)] + [booked(20, local(2026, 2, 27, 8), local(2026, 2, 27, 14))]
+    week1_full = [
+        booked(10 + i, local(2026, 2, 23 + i, 8), local(2026, 2, 23 + i, 16)) for i in range(4)
+    ] + [booked(20, local(2026, 2, 27, 8), local(2026, 2, 27, 14))]
     # 38h in week 1 + 4h = 42h -> fail
     assert codes(cg(assigned_shifts=week1_full), sun_night) == {"overtime"}
     # 36h in week 2 (Tue-Sat) + 4h = 40h -> fine
@@ -277,8 +281,9 @@ def test_fall_back_overnight_counts_real_hours():
     # 2026-11-01 is the US fall-back day. Sat 22:00 -> Sun 06:00 is 9 real hours, not 8.
     s = shift(local(2026, 10, 31, 22), local(2026, 11, 1, 6))
     assert hours_between(s.start, s.end) == 9
-    week = [booked(1 + i, local(2026, 10, 26 + i, 8), local(2026, 10, 26 + i, 16))
-            for i in range(4)]  # 32h Mon-Thu
+    week = [
+        booked(1 + i, local(2026, 10, 26 + i, 8), local(2026, 10, 26 + i, 16)) for i in range(4)
+    ]  # 32h Mon-Thu
     # 32 + 9 = 41 -> overtime. Wall-clock math would say 40 and wrongly allow it.
     assert codes(cg(assigned_shifts=week), s) == {"overtime"}
 
@@ -287,8 +292,9 @@ def test_spring_forward_overnight_counts_real_hours():
     # Sat 2026-03-07 22:00 -> Sun 06:00 is 7 real hours.
     s = shift(local(2026, 3, 7, 22), local(2026, 3, 8, 6))
     assert hours_between(s.start, s.end) == 7
-    week = [booked(1 + i, local(2026, 3, 2 + i, 8), local(2026, 3, 2 + i, 16))
-            for i in range(4)] + [booked(9, local(2026, 3, 6, 8), local(2026, 3, 6, 9))]
+    week = [
+        booked(1 + i, local(2026, 3, 2 + i, 8), local(2026, 3, 2 + i, 16)) for i in range(4)
+    ] + [booked(9, local(2026, 3, 6, 8), local(2026, 3, 6, 9))]
     # 33 + 7 = 40 -> allowed. Wall-clock math would say 41.
     assert codes(cg(assigned_shifts=week), s) == set()
 

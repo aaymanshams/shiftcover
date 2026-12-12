@@ -68,5 +68,5 @@ def weeks_touched(start: datetime, end: datetime, tz: ZoneInfo) -> list[tuple[da
 
 
 def last_local_day(end: datetime, tz: ZoneInfo) -> date:
-    """Local calendar date of the last moment of a shift (a shift ending at 00:00 ends the day before)."""
+    """Local date of the last moment of a shift. A shift ending at 00:00 ends the day before."""
     return (end.astimezone(tz) - timedelta(microseconds=1)).date()
