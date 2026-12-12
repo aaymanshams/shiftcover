@@ -51,6 +51,7 @@ class ShiftContext:
     label: str  # "Tue Mar 3 08:00-12:00"
     start_local: datetime
     area: str | None = None  # neighborhood, for offers
+    called_out: bool = False  # the sender already called out of this shift
 
 
 @dataclass(frozen=True)

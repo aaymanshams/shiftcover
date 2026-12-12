@@ -82,7 +82,11 @@ def parse_user_turn(ctx: ParseContext, text: str, retry_note: str | None = None)
         "",
         "Sender's upcoming shifts:",
     ]
-    lines += [f"- shift {s.shift_id}: {s.label}" for s in ctx.own_shifts] or ["- none"]
+    lines += [
+        f"- shift {s.shift_id}: {s.label}"
+        + (" (sender already called out)" if s.called_out else "")
+        for s in ctx.own_shifts
+    ] or ["- none"]
     lines += ["", "Open offers sent to the sender, awaiting reply:"]
     lines += [f"- shift {s.shift_id}: {s.label}" for s in ctx.pending_offers] or ["- none"]
     if ctx.recent:

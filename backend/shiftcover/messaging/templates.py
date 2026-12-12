@@ -138,6 +138,10 @@ TEMPLATES: dict[str, dict[str, str]] = {
         "es": "Hola, le escribe {agency}. Su cuidadora llegara unos {eta} minutos tarde a la "
         "visita de las {time}.",
     },
+    "scheduler_alert": {
+        "en": "[shiftcover] {summary}",
+        "es": "[shiftcover] {summary}",
+    },
     "scheduler_escalation": {
         "en": "[shiftcover] Callout #{callout_id} needs you ({reason}): {summary}",
         "es": "[shiftcover] Callout #{callout_id} needs you ({reason}): {summary}",

@@ -157,14 +157,16 @@ def parse_time(norm: str) -> tuple[int, int] | None:
 
 
 def counter_time(norm: str) -> tuple[int, int] | None:
-    """The proposed start in a counter-offer. Prefers the time next to 'instead' / 'start at'."""
-    m = re.search(
-        r"(?:do|start|come|be there|work|a las|desde las|at|from|after)\s+(?:at\s+)?"
-        r"(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)",
-        norm,
-    )
-    if m:
-        return parse_time(m.group(1))
+    """The proposed start in a counter-offer, preferring the time tied to 'start at' / 'do'."""
+    t = r"(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)"
+    for pattern in (
+        r"(?:start|come in|come|be there|get there) (?:at |by )?" + t,
+        r"(?:can|could) (?:only )?do " + t,
+        r"(?:a las|desde las|puedo a las) " + t,
+        r"(?:from|after) " + t,
+    ):
+        if m := re.search(pattern, norm):
+            return parse_time(m.group(1))
     return parse_time(norm)
 
 
@@ -191,14 +193,35 @@ def resolve(norm: str, options: list[ShiftContext], now: datetime) -> list[int]:
     if not options:
         return []
     days = mentioned_days(norm, now.date())
+    t = parse_time(norm)
     if days:
         hits = [s for s in options if s.start_local.date() in days]
-        return [s.shift_id for s in hits]
+        timed = [s for s in hits if t and (s.start_local.hour, s.start_local.minute) == t]
+        return [s.shift_id for s in (timed or hits)]
     if len(options) == 1:
         return [options[0].shift_id]
+    if t is not None:
+        # "my 8 AM shift": the next shift that starts at that time.
+        timed = sorted(
+            (s for s in options if (s.start_local.hour, s.start_local.minute) == t),
+            key=lambda s: s.start_local,
+        )
+        if timed:
+            return [timed[0].shift_id]
     soon = [s for s in options if s.start_local - now <= timedelta(hours=24)]
     if len(soon) == 1:
         return [soon[0].shift_id]
+    return []
+
+
+def next_shift(options: list[ShiftContext], now: datetime) -> list[int]:
+    """Running late with no day given means the next shift, if it starts within 12 hours."""
+    upcoming = sorted(
+        (s for s in options if s.start_local >= now - timedelta(hours=1)),
+        key=lambda s: s.start_local,
+    )
+    if upcoming and upcoming[0].start_local - now <= timedelta(hours=12):
+        return [upcoming[0].shift_id]
     return []
 
 
@@ -208,9 +231,9 @@ def classify(norm: str, ctx: ParseContext) -> ParsedItem | None:
     reason = detect_reason(norm)
 
     if _any(CANCEL, norm):
-        return ParsedItem(
-            intent=Intent.CANCEL_CALLOUT, shift_ids=resolve(norm, ctx.own_shifts, now)
-        )
+        called_out = [s for s in ctx.own_shifts if s.called_out]
+        options = called_out if called_out else ctx.own_shifts
+        return ParsedItem(intent=Intent.CANCEL_CALLOUT, shift_ids=resolve(norm, options, now))
 
     if _any(COUNTER_WORDS, norm) and re.search(r"\d", norm) and not _any(LATE, norm):
         t = counter_time(norm)
@@ -224,7 +247,7 @@ def classify(norm: str, ctx: ParseContext) -> ParsedItem | None:
     if _any(LATE, norm) and not _any(STRONG_CALLOUT, norm):
         return ParsedItem(
             intent=Intent.RUNNING_LATE,
-            shift_ids=resolve(norm, ctx.own_shifts, now),
+            shift_ids=resolve(norm, ctx.own_shifts, now) or next_shift(ctx.own_shifts, now),
             eta_minutes=eta_minutes(norm, ctx.own_shifts),
             reason=reason,
         )
