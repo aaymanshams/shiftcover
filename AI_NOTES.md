@@ -46,3 +46,20 @@ using the mock provider exercised it.
 **Fix:** Renamed the field to `message_kind`, and added
 `test_unsafe_llm_draft_is_replaced_by_template`, which uses a fake provider that writes a leaky
 draft, so this path now runs in CI.
+
+## 4. A caregiver who called out sick was offered another shift the same morning
+
+**What went wrong:** The hard constraints covered everything in the original spec (skills,
+availability, overlap, do-not-send, credentials, gender, language, pets, overtime), but none of
+them knew that a caregiver had just called out. Once Ruth's 8 AM shift was reassigned, her
+calendar looked free, so 13 minutes after texting "sick, can't make my 8 AM shift" she was
+offered, and accepted, a 10 AM shift for another client. Every test passed, because each test
+looked at one callout at a time.
+
+**How it was caught:** Watching the dashboard after triggering two random callouts in a row,
+not by any test.
+
+**Fix:** New hard constraint `not_called_out_same_day` in `matching/constraints.py`, fed by the
+caregiver's callouts for that local date (callouts they took back do not count). Unit tests
+cover the plain case and an overnight shift that touches the called-out day; an agent test
+checks the rule against real seeded data.

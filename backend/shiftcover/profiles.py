@@ -1,13 +1,14 @@
 """Convert database rows into the plain types the matching engine works on."""
 
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
 from .matching import AgencyPolicy, AssignedShift, CaregiverProfile, ClientProfile, ShiftRequest
-from .models import Agency, Caregiver, Client, Shift
+from .models import Agency, Callout, Caregiver, Client, Shift
 
 
 def policy_for(agency: Agency) -> AgencyPolicy:
@@ -48,7 +49,10 @@ def _availability(raw: dict) -> dict[int, list[tuple[int, int]]]:
 
 
 def caregiver_profile(
-    cg: Caregiver, assigned: list[AssignedShift], visits: dict[int, int]
+    cg: Caregiver,
+    assigned: list[AssignedShift],
+    visits: dict[int, int],
+    called_out_days: frozenset[date] = frozenset(),
 ) -> CaregiverProfile:
     return CaregiverProfile(
         id=cg.id,
@@ -66,6 +70,7 @@ def caregiver_profile(
         hire_date=cg.hire_date,
         assigned_shifts=tuple(assigned),
         past_visits_by_client=visits,
+        called_out_days=called_out_days,
     )
 
 
@@ -108,4 +113,25 @@ def caregiver_profiles(
         assert cg_id is not None
         visits[cg_id][client_id] += 1
 
-    return [caregiver_profile(c, by_cg[c.id], dict(visits[c.id])) for c in caregivers]
+    # Callouts the caregiver took back ("I can make it after all") do not count.
+    tz_name = session.scalar(select(Agency.timezone).where(Agency.id == agency_id))
+    tz = ZoneInfo(tz_name or "UTC")
+    called = session.execute(
+        select(Callout.original_caregiver_id, Shift.start_at)
+        .join(Shift, Callout.shift_id == Shift.id)
+        .where(
+            Callout.original_caregiver_id.in_(ids),
+            Shift.start_at < hi,
+            Shift.end_at > lo,
+            or_(Callout.resolved_by.is_(None), Callout.resolved_by != "original"),
+        )
+    ).all()
+    out_days: dict[int, set[date]] = {i: set() for i in ids}
+    for cg_id, start in called:
+        assert cg_id is not None
+        out_days[cg_id].add(start.astimezone(tz).date())
+
+    return [
+        caregiver_profile(c, by_cg[c.id], dict(visits[c.id]), frozenset(out_days[c.id]))
+        for c in caregivers
+    ]

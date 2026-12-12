@@ -130,8 +130,21 @@ def within_weekly_hours(
     return None
 
 
+def not_called_out_same_day(
+    cg: CaregiverProfile, shift: ShiftRequest, policy: AgencyPolicy
+) -> ConstraintFailure | None:
+    """Someone who called out (often sick) should not be offered other work that day."""
+    tz = ZoneInfo(policy.timezone)
+    days = {shift.start.astimezone(tz).date(), last_local_day(shift.end, tz)}
+    hit = sorted(days & cg.called_out_days)
+    if hit:
+        return ConstraintFailure("called_out_today", f"Called out of a shift on {hit[0]}")
+    return None
+
+
 ALL_CHECKS: tuple[Check, ...] = (
     not_original_caregiver,
+    not_called_out_same_day,
     has_required_skills,
     not_on_do_not_send,
     matches_gender_preference,

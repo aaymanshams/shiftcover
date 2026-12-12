@@ -20,6 +20,13 @@ def shift_label(start: datetime, end: datetime, tz_name: str, language: str = "e
     return f"{s:%a %b %-d}, {_clock(s)}-{_clock(e)}"
 
 
+def date_label(moment: datetime, tz_name: str, language: str = "en") -> str:
+    d = moment.astimezone(ZoneInfo(tz_name))
+    if language == "es":
+        return f"{ES_DAYS[d.weekday()]} {d.day} {ES_MONTHS[d.month - 1]}"
+    return f"{d:%a %b %-d}"
+
+
 def time_label(moment: datetime, tz_name: str) -> str:
     return _clock(moment.astimezone(ZoneInfo(tz_name)))
 

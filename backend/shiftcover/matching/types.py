@@ -34,6 +34,8 @@ class CaregiverProfile:
     hire_date: date
     assigned_shifts: Sequence[AssignedShift] = ()
     past_visits_by_client: Mapping[int, int] = field(default_factory=dict)
+    # Local dates on which this caregiver called out of a shift.
+    called_out_days: frozenset[date] = frozenset()
 
 
 @dataclass(frozen=True)

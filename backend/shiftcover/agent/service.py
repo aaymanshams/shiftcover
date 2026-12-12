@@ -23,7 +23,7 @@ from ..models import Agency, Callout, Candidate, Caregiver, Client, Offer, Shift
 from ..profiles import caregiver_profiles, policy_for, shift_request
 from ..sim.personas import plan_reply
 from .jobs import cancel_jobs, schedule
-from .labels import first_name, shift_label, short_name, time_label
+from .labels import date_label, first_name, shift_label, short_name, time_label
 from .state import ACTIVE, State, audit, transition
 
 ESCALATION_TEXT = {
@@ -602,9 +602,11 @@ def fill(
 
     say(c, cg, "confirm_assignment", callout.id, when=when(agency, shift, cg.preferred_language))
     client = shift.client
+    family_language = client.language_required or "en"
     family_facts = {
         "agency": agency.name.split(" (")[0],
         "time": time_label(original_start, agency.timezone),
+        "date": date_label(original_start, agency.timezone, family_language),
         "caregiver": short_name(cg.name),
     }
     if counter_offer is not None:

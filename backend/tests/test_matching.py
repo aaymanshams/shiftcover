@@ -184,6 +184,20 @@ def test_original_caregiver_excluded():
     assert codes(cg(id=1), s) == {"original_caregiver"}
 
 
+def test_called_out_same_day_excluded():
+    # Shift is Tue 2026-03-03; a callout that day blocks it, one on Monday does not.
+    assert codes(cg(called_out_days=frozenset({date(2026, 3, 3)})), TUE_MORNING) == {
+        "called_out_today"
+    }
+    assert codes(cg(called_out_days=frozenset({date(2026, 3, 2)})), TUE_MORNING) == set()
+
+
+def test_called_out_day_uses_local_date_for_overnight_shift():
+    # Mon 22:00 to Tue 06:00 local touches both days.
+    overnight = shift(local(2026, 3, 2, 22), local(2026, 3, 3, 6))
+    assert "called_out_today" in codes(cg(called_out_days=frozenset({date(2026, 3, 3)})), overnight)
+
+
 # --- credentials ----------------------------------------------------------
 
 

@@ -418,3 +418,27 @@ def test_unsafe_llm_draft_is_replaced_by_template(db):
         assert bodies and not any("dementia" in b or "Larkspur" in b for b in bodies)
         blocks = s.scalars(select(AuditEvent).where(AuditEvent.kind == "safety_block")).all()
         assert blocks and blocks[0].data["message_kind"] == "offer"
+
+
+def test_caregiver_who_called_out_is_not_offered_other_shifts_that_day(db):
+    shift_id, original, _ = pick_shift(db)
+    sim = Sim(db, NOW)
+    sim.text(original, "sick, can't make my 8 AM shift")
+    with db() as s:
+        agency = s.scalar(select(Agency))
+        shift = s.get(Shift, shift_id)
+        later = s.scalars(
+            select(Shift).where(
+                Shift.start_at > shift.end_at,
+                Shift.start_at < shift.start_at + timedelta(hours=14),
+                Shift.caregiver_id.is_not(None),
+            )
+        ).all()
+        assert later
+        profiles = caregiver_profiles(
+            s, agency.id, later[0].start_at, later[0].end_at, NOW, caregiver_ids=[original]
+        )
+        failures = check_all(
+            profiles[0], shift_request(later[0], later[0].caregiver_id), policy_for(agency)
+        )
+        assert "called_out_today" in {f.code for f in failures}

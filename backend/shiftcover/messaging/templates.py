@@ -121,10 +121,10 @@ TEMPLATES: dict[str, dict[str, str]] = {
         "cosa, llama a la oficina.",
     },
     "family_filled": {
-        "en": "Hello from {agency}. Today's visit at {time} will be covered by {caregiver}. The "
-        "original caregiver is out. Reply or call the office with any questions.",
-        "es": "Hola, le escribe {agency}. La visita de las {time} la cubrira {caregiver}. La "
-        "cuidadora habitual no puede asistir. Responda o llame si tiene preguntas.",
+        "en": "Hello from {agency}. The usual caregiver is out, so {caregiver} will cover the "
+        "{date} visit at {time}. Reply or call the office with any questions.",
+        "es": "Hola, le escribe {agency}. La cuidadora habitual no puede asistir; {caregiver} "
+        "cubrira la visita del {date} a las {time}. Responda o llame si tiene preguntas.",
     },
     "family_filled_counter": {
         "en": "Hello from {agency}. The visit planned for {time} will start at {proposed} with "
