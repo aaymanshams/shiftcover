@@ -5,7 +5,6 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 
 COPY pyproject.toml ./
 COPY shiftcover ./shiftcover
-COPY evals ./evals
 RUN pip install --no-cache-dir .
 
 COPY alembic.ini ./

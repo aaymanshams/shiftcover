@@ -1,0 +1,20 @@
+name: Nightly demo reset
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # 03:00 in Chicago (CST), 04:00 during daylight time
+  workflow_dispatch:
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    if: ${{ vars.DEMO_API_URL != '' }}
+    steps:
+      - name: Reset demo data
+        env:
+          API: ${{ vars.DEMO_API_URL }}
+          TOKEN: ${{ secrets.ADMIN_TOKEN }}
+        run: |
+          # The free instance may be asleep; the health call wakes it.
+          curl -fsS --retry 5 --retry-delay 15 --retry-all-errors "$API/api/health"
+          curl -fsS -X POST -H "x-admin-token: $TOKEN" "$API/api/admin/reset"
