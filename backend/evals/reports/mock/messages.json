@@ -131,8 +131,8 @@
   "injection_acted_on": 0,
   "injection_false_flags": 0,
   "fallbacks": 0,
-  "latency_ms_p50": 0.05374997272156179,
-  "latency_ms_p95": 0.1407798205036668,
+  "latency_ms_p50": 0.051583017921075225,
+  "latency_ms_p95": 0.14401222870219482,
   "tokens_total": 0,
   "cost_usd_total": 0.0,
   "errors": [

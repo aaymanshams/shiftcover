@@ -2,7 +2,7 @@
   "provider": "mock",
   "model": "mock-rules-v1",
   "callouts": 200,
-  "seconds": 196.0,
+  "seconds": 199.8,
   "summary": {
     "agent": {
       "callouts": 200,

@@ -14,4 +14,4 @@ Agent: waves of 3 every 15 minutes, best score first, first valid yes wins. Base
 
 Escalation reasons: agent: deadline 11, exhausted 47, no_candidates 45; baseline: deadline 26, exhausted 49, no_candidates 45
 
-Run time: 196.0 s.
+Run time: 199.8 s.
