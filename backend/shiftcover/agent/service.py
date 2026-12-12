@@ -721,6 +721,7 @@ def cancel_by_original(c: Ctx, callout_id: int, cg: Caregiver) -> str:
     shift.caregiver_id = cg.id
     shift.status = "scheduled"
     _withdraw_offers(c, callout, agency)
+    callout.resolved_by = "original"
     transition(
         c.session, callout, State.CANCELLED, c.now, f"{cg.name} can work the shift after all"
     )

@@ -54,6 +54,14 @@ def run_job(c: Ctx, job: Job) -> None:
         cg = c.session.get(Caregiver, int(job.payload["caregiver_id"]))
         assert cg is not None
         handle_inbound(c, cg, str(job.payload["text"]), channel="sim")
+    elif job.kind == "scripted_reply":
+        from ..demo import run_scripted_reply
+
+        run_scripted_reply(c, job.payload)
+    elif job.kind == "demo_end":
+        from ..demo import end_guided_demo
+
+        end_guided_demo(c)
     else:
         raise ValueError(f"unknown job kind {job.kind}")
 

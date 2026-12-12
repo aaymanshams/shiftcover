@@ -124,6 +124,7 @@ def cancel(c: Ctx, callout_id: int, by: str = "scheduler", note: str = "") -> No
     agency = get_agency(c.session)
     _withdraw_offers(c, callout, agency)
     callout.shift.status = "cancelled"
+    callout.resolved_by = "human"
     transition(c.session, callout, State.CANCELLED, c.now, f"{by} cancelled the visit: {note}")
     cancel_jobs(c.session, callout.id)
 
