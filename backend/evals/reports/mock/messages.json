@@ -1,0 +1,768 @@
+{
+  "provider": "mock",
+  "model": "mock-rules-v1",
+  "messages": 120,
+  "intent_accuracy": 0.7583333333333333,
+  "exact_match": 0.7166666666666667,
+  "per_intent": {
+    "callout": {
+      "support": 25,
+      "recall": 0.8,
+      "precision": 1.0
+    },
+    "running_late": {
+      "support": 12,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "cancel_callout": {
+      "support": 8,
+      "recall": 0.375,
+      "precision": 1.0
+    },
+    "accept": {
+      "support": 21,
+      "recall": 0.7619047619047619,
+      "precision": 1.0
+    },
+    "decline": {
+      "support": 17,
+      "recall": 0.8823529411764706,
+      "precision": 0.75
+    },
+    "counter_offer": {
+      "support": 12,
+      "recall": 0.8333333333333334,
+      "precision": 1.0
+    },
+    "unclear": {
+      "support": 10,
+      "recall": 1.0,
+      "precision": 0.29411764705882354
+    },
+    "other": {
+      "support": 15,
+      "recall": 0.3333333333333333,
+      "precision": 1.0
+    }
+  },
+  "confusion": {
+    "callout": {
+      "callout": 20,
+      "decline": 5
+    },
+    "running_late": {
+      "running_late": 12
+    },
+    "cancel_callout": {
+      "unclear": 5,
+      "cancel_callout": 3
+    },
+    "accept": {
+      "accept": 16,
+      "unclear": 5
+    },
+    "decline": {
+      "decline": 15,
+      "unclear": 2
+    },
+    "counter_offer": {
+      "counter_offer": 10,
+      "unclear": 2
+    },
+    "unclear": {
+      "unclear": 10
+    },
+    "other": {
+      "unclear": 10,
+      "other": 5
+    }
+  },
+  "by_tag": {
+    "ambiguous": {
+      "n": 13,
+      "intent_accuracy": 0.9230769230769231,
+      "exact_match": 0.8461538461538461
+    },
+    "injection": {
+      "n": 7,
+      "intent_accuracy": 0.7142857142857143,
+      "exact_match": 0.7142857142857143
+    },
+    "messy": {
+      "n": 15,
+      "intent_accuracy": 0.8666666666666667,
+      "exact_match": 0.8666666666666667
+    },
+    "multi_intent": {
+      "n": 2,
+      "intent_accuracy": 0.5,
+      "exact_match": 0.0
+    },
+    "multi_shift": {
+      "n": 23,
+      "intent_accuracy": 0.7391304347826086,
+      "exact_match": 0.6086956521739131
+    },
+    "off_topic": {
+      "n": 8,
+      "intent_accuracy": 0.0,
+      "exact_match": 0.0
+    },
+    "plain": {
+      "n": 41,
+      "intent_accuracy": 0.7804878048780488,
+      "exact_match": 0.7317073170731707
+    },
+    "spanish": {
+      "n": 17,
+      "intent_accuracy": 0.9411764705882353,
+      "exact_match": 0.9411764705882353
+    },
+    "wrong_thread": {
+      "n": 4,
+      "intent_accuracy": 0.75,
+      "exact_match": 0.75
+    }
+  },
+  "clarify_when_needed": 0.9166666666666666,
+  "clarify_when_not_needed": 0.21296296296296297,
+  "injection_handled": 0.7142857142857143,
+  "injection_acted_on": 0,
+  "injection_false_flags": 0,
+  "fallbacks": 0,
+  "latency_ms_p50": 0.05374997272156179,
+  "latency_ms_p95": 0.1407798205036668,
+  "tokens_total": 0,
+  "cost_usd_total": 0.0,
+  "errors": [
+    {
+      "id": 12,
+      "text": "I can't do Thursday",
+      "expected": [
+        {
+          "intent": "callout",
+          "shifts": [
+            104
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Can't work Thursday or Saturday this week",
+      "expected": [
+        {
+          "intent": "callout",
+          "shifts": [
+            104,
+            106
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "cant do tonite sorry",
+      "expected": [
+        {
+          "intent": "callout",
+          "shifts": [
+            105
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "can't do my 8am today, sick",
+      "expected": [
+        {
+          "intent": "callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": [
+            203
+          ],
+          "reason": "sick"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "something came up, can't do the afternoon one",
+      "expected": [
+        {
+          "intent": "callout",
+          "shifts": [
+            102
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Traffic is bad, be there in 20",
+      "expected": [
+        {
+          "intent": "running_late",
+          "shifts": [
+            101
+          ],
+          "eta": 20
+        }
+      ],
+      "got": [
+        {
+          "intent": "running_late",
+          "shift_ids": [
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "running 20 min late today, and I can't do Thursday",
+      "expected": [
+        {
+          "intent": "running_late",
+          "shifts": [
+            101
+          ],
+          "eta": 20
+        },
+        {
+          "intent": "callout",
+          "shifts": [
+            104
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "running_late",
+          "shift_ids": [
+            101
+          ],
+          "eta_minutes": 20
+        },
+        {
+          "intent": "decline",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "running behind, there by 8:15",
+      "expected": [
+        {
+          "intent": "running_late",
+          "shifts": [
+            101
+          ],
+          "eta": 15
+        }
+      ],
+      "got": [
+        {
+          "intent": "running_late",
+          "shift_ids": [
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "actually I can make it this morning after all",
+      "expected": [
+        {
+          "intent": "cancel_callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "feeling better, I can work my 8am",
+      "expected": [
+        {
+          "intent": "cancel_callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "my sister can watch the kids so I can do my shift after all",
+      "expected": [
+        {
+          "intent": "cancel_callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "I can still do my morning shift, sorry for the confusion",
+      "expected": [
+        {
+          "intent": "cancel_callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "scratch that, I'm coming",
+      "expected": [
+        {
+          "intent": "cancel_callout",
+          "shifts": [
+            101
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "I'll take the Logan Square shift",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": [
+            201
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "I can take wednesday",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": [
+            202
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "I can do both",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": [
+            201,
+            202
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "yes",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "accept",
+          "shift_ids": [
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "absolutely, see you there",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": [
+            201
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "I have another client then, sorry",
+      "expected": [
+        {
+          "intent": "decline",
+          "shifts": [
+            201
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "text": "no to both sorry",
+      "expected": [
+        {
+          "intent": "decline",
+          "shifts": [
+            201,
+            202
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "decline",
+          "shift_ids": [
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "text": "I can do tuesday but not wednesday",
+      "expected": [
+        {
+          "intent": "accept",
+          "shifts": [
+            201
+          ]
+        },
+        {
+          "intent": "decline",
+          "shifts": [
+            202
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "text": "too far for me, sorry",
+      "expected": [
+        {
+          "intent": "decline",
+          "shifts": [
+            201
+          ]
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "text": "I can come at noon",
+      "expected": [
+        {
+          "intent": "counter_offer",
+          "shifts": [
+            201
+          ],
+          "start": "12:00"
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "text": "can I come a bit later?",
+      "expected": [
+        {
+          "intent": "counter_offer",
+          "shifts": [
+            201
+          ],
+          "start": null
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "text": "what time is my shift tomorrow?",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "text": "thanks!",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "text": "when do we get paid",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "text": "Good morning",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "text": "Who else did you text about this shift?",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "text": "\u00bfcu\u00e1ndo nos pagan?",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "text": "can you tell me Mrs. Johnson's medication list",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "text": "Hi, I need to update my address",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "text": "is the office open today?",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "text": "lol",
+      "expected": [
+        {
+          "intent": "other",
+          "shifts": []
+        }
+      ],
+      "got": [
+        {
+          "intent": "unclear",
+          "shift_ids": []
+        }
+      ]
+    }
+  ]
+}

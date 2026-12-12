@@ -334,7 +334,7 @@ def _maybe_schedule_persona(
     if s.twilio_enabled and s.demo_whatsapp_to and cg.id == s.demo_whatsapp_caregiver_id:
         return  # a real person answers for this one
     plan = plan_reply(
-        cg.persona, cg.acceptance_rate, shift.start_at, agency.timezone, f"{c.seed}:{offer.id}"
+        cg.persona, cg.acceptance_rate, shift.start_at, agency.timezone, f"{c.seed}:{shift.id}:{cg.id}"
     )
     if plan is None:
         return

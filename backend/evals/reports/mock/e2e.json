@@ -1,0 +1,4062 @@
+{
+  "provider": "mock",
+  "model": "mock-rules-v1",
+  "callouts": 200,
+  "seconds": 196.0,
+  "summary": {
+    "agent": {
+      "callouts": 200,
+      "fill_rate": 0.485,
+      "fill_rate_with_candidates": 0.6258064516129033,
+      "filled_without_human": 0.485,
+      "median_minutes_to_fill": 6.0,
+      "p90_minutes_to_fill": 18.0,
+      "escalation_rate": 0.515,
+      "escalation_reasons": {
+        "no_candidates": 45,
+        "exhausted": 47,
+        "deadline": 11
+      },
+      "offers_per_fill": 5.350515463917525,
+      "messages_per_fill": 11.31958762886598,
+      "llm_calls_per_callout": 0.0,
+      "tokens_per_callout": 0.0,
+      "cost_per_callout": 0.0,
+      "llm_latency_ms_p50": null,
+      "llm_latency_ms_p95": null,
+      "final_states": {
+        "filled": 97,
+        "escalated": 102,
+        "pending_approval": 1
+      }
+    },
+    "baseline": {
+      "callouts": 200,
+      "fill_rate": 0.4,
+      "fill_rate_with_candidates": 0.5161290322580645,
+      "filled_without_human": 0.4,
+      "median_minutes_to_fill": 22.0,
+      "p90_minutes_to_fill": 54.0,
+      "escalation_rate": 0.6,
+      "escalation_reasons": {
+        "no_candidates": 45,
+        "exhausted": 49,
+        "deadline": 26
+      },
+      "offers_per_fill": 5.7,
+      "messages_per_fill": 11.75,
+      "llm_calls_per_callout": 0.0,
+      "tokens_per_callout": 0.0,
+      "cost_per_callout": 0.0,
+      "llm_latency_ms_p50": null,
+      "llm_latency_ms_p95": null,
+      "final_states": {
+        "filled": 80,
+        "escalated": 116,
+        "pending_approval": 4
+      }
+    }
+  },
+  "runs": [
+    {
+      "i": 0,
+      "shift_id": 59,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 1,
+      "shift_id": 251,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 2,
+      "shift_id": 45,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 3,
+      "shift_id": 309,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 4,
+      "shift_id": 280,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 5,
+      "shift_id": 284,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 6,
+      "shift_id": 245,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 7,
+      "shift_id": 213,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 48.0,
+      "offers": 11,
+      "escalation_reason": null
+    },
+    {
+      "i": 8,
+      "shift_id": 3,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 9,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 9,
+      "shift_id": 39,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 10,
+      "shift_id": 132,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 11.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 11,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 12,
+      "shift_id": 245,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 13,
+      "shift_id": 100,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 14,
+      "shift_id": 123,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 15,
+      "shift_id": 168,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 16,
+      "shift_id": 263,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 17,
+      "shift_id": 155,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 18,
+      "shift_id": 280,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 19,
+      "shift_id": 133,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 20,
+      "shift_id": 226,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 21,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 22,
+      "shift_id": 13,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 23,
+      "shift_id": 170,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 24,
+      "shift_id": 207,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 25,
+      "shift_id": 201,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 26,
+      "shift_id": 279,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 27,
+      "shift_id": 58,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 28,
+      "shift_id": 252,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 29,
+      "shift_id": 245,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 30,
+      "shift_id": 266,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 31,
+      "shift_id": 206,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 32,
+      "shift_id": 234,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 33,
+      "shift_id": 264,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 34,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 35,
+      "shift_id": 68,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 36,
+      "shift_id": 265,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 37,
+      "shift_id": 315,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 38,
+      "shift_id": 232,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 39,
+      "shift_id": 243,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 40,
+      "shift_id": 60,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 41,
+      "shift_id": 232,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 42,
+      "shift_id": 123,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 16.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 43,
+      "shift_id": 201,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 44,
+      "shift_id": 278,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 45,
+      "shift_id": 234,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 46,
+      "shift_id": 211,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 47,
+      "shift_id": 134,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 48,
+      "shift_id": 5,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 6,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 49,
+      "shift_id": 73,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 50,
+      "shift_id": 226,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 51,
+      "shift_id": 245,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 52,
+      "shift_id": 98,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 53,
+      "shift_id": 244,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 54,
+      "shift_id": 262,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 55,
+      "shift_id": 212,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 56,
+      "shift_id": 15,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 57,
+      "shift_id": 149,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 58,
+      "shift_id": 44,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 59,
+      "shift_id": 263,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 60,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 61,
+      "shift_id": 207,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 62,
+      "shift_id": 29,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 63,
+      "shift_id": 250,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 64,
+      "shift_id": 43,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 65,
+      "shift_id": 204,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 66,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 67,
+      "shift_id": 42,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 68,
+      "shift_id": 223,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 69,
+      "shift_id": 277,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 70,
+      "shift_id": 312,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 71,
+      "shift_id": 114,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 72,
+      "shift_id": 314,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 73,
+      "shift_id": 277,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 74,
+      "shift_id": 320,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 75,
+      "shift_id": 74,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 28.0,
+      "offers": 9,
+      "escalation_reason": null
+    },
+    {
+      "i": 76,
+      "shift_id": 148,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 11.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 77,
+      "shift_id": 285,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 78,
+      "shift_id": 69,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 79,
+      "shift_id": 104,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 80,
+      "shift_id": 299,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 81,
+      "shift_id": 309,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 82,
+      "shift_id": 133,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 83,
+      "shift_id": 205,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 84,
+      "shift_id": 69,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 9.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 85,
+      "shift_id": 146,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 86,
+      "shift_id": 204,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 87,
+      "shift_id": 73,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 7.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 88,
+      "shift_id": 97,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 89,
+      "shift_id": 6,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 6,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 90,
+      "shift_id": 176,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 91,
+      "shift_id": 26,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 92,
+      "shift_id": 167,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 93,
+      "shift_id": 13,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 94,
+      "shift_id": 233,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 95,
+      "shift_id": 145,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 96,
+      "shift_id": 151,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 97,
+      "shift_id": 250,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 98,
+      "shift_id": 284,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 99,
+      "shift_id": 84,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 100,
+      "shift_id": 307,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 101,
+      "shift_id": 99,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 15.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 102,
+      "shift_id": 315,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 103,
+      "shift_id": 226,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 104,
+      "shift_id": 110,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 6.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 105,
+      "shift_id": 278,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 106,
+      "shift_id": 15,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 107,
+      "shift_id": 85,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 108,
+      "shift_id": 277,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 10.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 109,
+      "shift_id": 223,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 110,
+      "shift_id": 243,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 111,
+      "shift_id": 68,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 112,
+      "shift_id": 102,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 113,
+      "shift_id": 70,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 13.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 114,
+      "shift_id": 88,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 115,
+      "shift_id": 128,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 116,
+      "shift_id": 268,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 117,
+      "shift_id": 39,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 18.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 118,
+      "shift_id": 146,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 6,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 119,
+      "shift_id": 165,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 120,
+      "shift_id": 126,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 121,
+      "shift_id": 250,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 122,
+      "shift_id": 132,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 123,
+      "shift_id": 86,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 124,
+      "shift_id": 264,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 125,
+      "shift_id": 220,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 126,
+      "shift_id": 266,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 11.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 127,
+      "shift_id": 129,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 128,
+      "shift_id": 101,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 129,
+      "shift_id": 4,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 6,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 130,
+      "shift_id": 225,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 131,
+      "shift_id": 203,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 132,
+      "shift_id": 87,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 133,
+      "shift_id": 167,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 134,
+      "shift_id": 167,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 135,
+      "shift_id": 284,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 136,
+      "shift_id": 102,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 137,
+      "shift_id": 314,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 138,
+      "shift_id": 280,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 139,
+      "shift_id": 101,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 140,
+      "shift_id": 134,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 7.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 141,
+      "shift_id": 127,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 142,
+      "shift_id": 68,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 143,
+      "shift_id": 126,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "pending_approval",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 144,
+      "shift_id": 212,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 145,
+      "shift_id": 56,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 146,
+      "shift_id": 168,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 147,
+      "shift_id": 319,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 148,
+      "shift_id": 252,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 149,
+      "shift_id": 129,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 150,
+      "shift_id": 29,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 151,
+      "shift_id": 148,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 9.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 152,
+      "shift_id": 125,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 153,
+      "shift_id": 29,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 154,
+      "shift_id": 204,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 155,
+      "shift_id": 205,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 156,
+      "shift_id": 27,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 157,
+      "shift_id": 111,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 158,
+      "shift_id": 147,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 159,
+      "shift_id": 43,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 160,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 161,
+      "shift_id": 148,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 9.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 162,
+      "shift_id": 311,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 163,
+      "shift_id": 22,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 164,
+      "shift_id": 148,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 30.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 165,
+      "shift_id": 102,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 166,
+      "shift_id": 227,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 167,
+      "shift_id": 59,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 168,
+      "shift_id": 251,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 169,
+      "shift_id": 176,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 170,
+      "shift_id": 168,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 171,
+      "shift_id": 212,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 6,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 172,
+      "shift_id": 131,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 173,
+      "shift_id": 133,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 174,
+      "shift_id": 144,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 175,
+      "shift_id": 149,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 24.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 176,
+      "shift_id": 12,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 177,
+      "shift_id": 155,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 178,
+      "shift_id": 281,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 6.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 179,
+      "shift_id": 57,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 180,
+      "shift_id": 314,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 181,
+      "shift_id": 59,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 182,
+      "shift_id": 67,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 183,
+      "shift_id": 167,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 184,
+      "shift_id": 145,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 7.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 185,
+      "shift_id": 207,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 186,
+      "shift_id": 67,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 187,
+      "shift_id": 205,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 188,
+      "shift_id": 173,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 189,
+      "shift_id": 206,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 190,
+      "shift_id": 67,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 191,
+      "shift_id": 270,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 192,
+      "shift_id": 270,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 193,
+      "shift_id": 200,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 194,
+      "shift_id": 72,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 30.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 195,
+      "shift_id": 12,
+      "lead_hours": 1.5,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 20.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 196,
+      "shift_id": 129,
+      "lead_hours": 12,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 197,
+      "shift_id": 234,
+      "lead_hours": 6,
+      "strategy": "agent",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 198,
+      "shift_id": 126,
+      "lead_hours": 3,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 199,
+      "shift_id": 70,
+      "lead_hours": 20,
+      "strategy": "agent",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 0,
+      "shift_id": 59,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 32.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 1,
+      "shift_id": 251,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 2,
+      "shift_id": 45,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 37.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 3,
+      "shift_id": 309,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 4,
+      "shift_id": 280,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 5,
+      "shift_id": 284,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 6,
+      "shift_id": 245,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 7,
+      "shift_id": 213,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 103.0,
+      "offers": 11,
+      "escalation_reason": null
+    },
+    {
+      "i": 8,
+      "shift_id": 3,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 9,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 9,
+      "shift_id": 39,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 24.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 10,
+      "shift_id": 132,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 11,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 12,
+      "shift_id": 245,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 13,
+      "shift_id": 100,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "pending_approval",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 14,
+      "shift_id": 123,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 38.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 15,
+      "shift_id": 168,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 16,
+      "shift_id": 263,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 17,
+      "shift_id": 155,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 18,
+      "shift_id": 280,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 19,
+      "shift_id": 133,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 20,
+      "shift_id": 226,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 21,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 33.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 22,
+      "shift_id": 13,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 13.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 23,
+      "shift_id": 170,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 24,
+      "shift_id": 207,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 25,
+      "shift_id": 201,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 26,
+      "shift_id": 279,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 5.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 27,
+      "shift_id": 58,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 28,
+      "shift_id": 252,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 29,
+      "shift_id": 245,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 30,
+      "shift_id": 266,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 31,
+      "shift_id": 206,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 32,
+      "shift_id": 234,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 33,
+      "shift_id": 264,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 11.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 34,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 35,
+      "shift_id": 68,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 29.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 36,
+      "shift_id": 265,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 37,
+      "shift_id": 315,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 38,
+      "shift_id": 232,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 39,
+      "shift_id": 243,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 40,
+      "shift_id": 60,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 31.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 41,
+      "shift_id": 232,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 42,
+      "shift_id": 123,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 31.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 43,
+      "shift_id": 201,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 44,
+      "shift_id": 278,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 53.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 45,
+      "shift_id": 234,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 46,
+      "shift_id": 211,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 35.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 47,
+      "shift_id": 134,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 48,
+      "shift_id": 5,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 49,
+      "shift_id": 73,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 42.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 50,
+      "shift_id": 226,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 51,
+      "shift_id": 245,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 52,
+      "shift_id": 98,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 53,
+      "shift_id": 244,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 54,
+      "shift_id": 262,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 54.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 55,
+      "shift_id": 212,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 29.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 56,
+      "shift_id": 15,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 51.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 57,
+      "shift_id": 149,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 58,
+      "shift_id": 44,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 59,
+      "shift_id": 263,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 60,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 61,
+      "shift_id": 207,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 62,
+      "shift_id": 29,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 41.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 63,
+      "shift_id": 250,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 64,
+      "shift_id": 43,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 65,
+      "shift_id": 204,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 66,
+      "shift_id": 223,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 67,
+      "shift_id": 42,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 68,
+      "shift_id": 223,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 69,
+      "shift_id": 277,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 10.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 70,
+      "shift_id": 312,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 71,
+      "shift_id": 114,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 72,
+      "shift_id": 314,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 73,
+      "shift_id": 277,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 74,
+      "shift_id": 320,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 4.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 75,
+      "shift_id": 74,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 76,
+      "shift_id": 148,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 77,
+      "shift_id": 285,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 26.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 78,
+      "shift_id": 69,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 21.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 79,
+      "shift_id": 104,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 80,
+      "shift_id": 299,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 81,
+      "shift_id": 309,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 82,
+      "shift_id": 133,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 83,
+      "shift_id": 205,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 84,
+      "shift_id": 69,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 24.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 85,
+      "shift_id": 146,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 64.0,
+      "offers": 7,
+      "escalation_reason": null
+    },
+    {
+      "i": 86,
+      "shift_id": 204,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 87,
+      "shift_id": 73,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 67.0,
+      "offers": 7,
+      "escalation_reason": null
+    },
+    {
+      "i": 88,
+      "shift_id": 97,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 89,
+      "shift_id": 6,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 90,
+      "shift_id": 176,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 91,
+      "shift_id": 26,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 92,
+      "shift_id": 167,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 93,
+      "shift_id": 13,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 13.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 94,
+      "shift_id": 233,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 95,
+      "shift_id": 145,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 45.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 96,
+      "shift_id": 151,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 97,
+      "shift_id": 250,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 98,
+      "shift_id": 284,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 3.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 99,
+      "shift_id": 84,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 100,
+      "shift_id": 307,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 101,
+      "shift_id": 99,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "pending_approval",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 102,
+      "shift_id": 315,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 103,
+      "shift_id": 226,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 104,
+      "shift_id": 110,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 6.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 105,
+      "shift_id": 278,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 16.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 106,
+      "shift_id": 15,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 107,
+      "shift_id": 85,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 108,
+      "shift_id": 277,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 109,
+      "shift_id": 223,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 110,
+      "shift_id": 243,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 111,
+      "shift_id": 68,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 31.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 112,
+      "shift_id": 102,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 113,
+      "shift_id": 70,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 114,
+      "shift_id": 88,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 115,
+      "shift_id": 128,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 33.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 116,
+      "shift_id": 268,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 11.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 117,
+      "shift_id": 39,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 39.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 118,
+      "shift_id": 146,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 119,
+      "shift_id": 165,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 120,
+      "shift_id": 126,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 121,
+      "shift_id": 250,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 122,
+      "shift_id": 132,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 42.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 123,
+      "shift_id": 86,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 124,
+      "shift_id": 264,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 14.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 125,
+      "shift_id": 220,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 126,
+      "shift_id": 266,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 41.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 127,
+      "shift_id": 129,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 128,
+      "shift_id": 101,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 129,
+      "shift_id": 4,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 130,
+      "shift_id": 225,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 131,
+      "shift_id": 203,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 132,
+      "shift_id": 87,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 8.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 133,
+      "shift_id": 167,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 134,
+      "shift_id": 167,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 135,
+      "shift_id": 284,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 136,
+      "shift_id": 102,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 137,
+      "shift_id": 314,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 138,
+      "shift_id": 280,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 139,
+      "shift_id": 101,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 140,
+      "shift_id": 134,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 24.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 141,
+      "shift_id": 127,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 22.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 142,
+      "shift_id": 68,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 15.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 143,
+      "shift_id": 126,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "pending_approval",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 144,
+      "shift_id": 212,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 145,
+      "shift_id": 56,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 146,
+      "shift_id": 168,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 147,
+      "shift_id": 319,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 2.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 148,
+      "shift_id": 252,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 149,
+      "shift_id": 129,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 31.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 150,
+      "shift_id": 29,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 151,
+      "shift_id": 148,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 10.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 152,
+      "shift_id": 125,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 54.0,
+      "offers": 6,
+      "escalation_reason": null
+    },
+    {
+      "i": 153,
+      "shift_id": 29,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 154,
+      "shift_id": 204,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 155,
+      "shift_id": 205,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 156,
+      "shift_id": 27,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 157,
+      "shift_id": 111,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 158,
+      "shift_id": 147,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 159,
+      "shift_id": 43,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 15.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 160,
+      "shift_id": 285,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 1.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 161,
+      "shift_id": 148,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 36.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 162,
+      "shift_id": 311,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 163,
+      "shift_id": 22,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 42.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 164,
+      "shift_id": 148,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 23.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 165,
+      "shift_id": 102,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 166,
+      "shift_id": 227,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 167,
+      "shift_id": 59,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 168,
+      "shift_id": 251,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 169,
+      "shift_id": 176,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 170,
+      "shift_id": 168,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 171,
+      "shift_id": 212,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 172,
+      "shift_id": 131,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 173,
+      "shift_id": 133,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 174,
+      "shift_id": 144,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 64.0,
+      "offers": 7,
+      "escalation_reason": null
+    },
+    {
+      "i": 175,
+      "shift_id": 149,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 19.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 176,
+      "shift_id": 12,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 12.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 177,
+      "shift_id": 155,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 70.0,
+      "offers": 8,
+      "escalation_reason": null
+    },
+    {
+      "i": 178,
+      "shift_id": 281,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 6.0,
+      "offers": 1,
+      "escalation_reason": null
+    },
+    {
+      "i": 179,
+      "shift_id": 57,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 180,
+      "shift_id": 314,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 0,
+      "escalation_reason": "no_candidates"
+    },
+    {
+      "i": 181,
+      "shift_id": 59,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 182,
+      "shift_id": 67,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 63.0,
+      "offers": 7,
+      "escalation_reason": null
+    },
+    {
+      "i": 183,
+      "shift_id": 167,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 184,
+      "shift_id": 145,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 17.0,
+      "offers": 2,
+      "escalation_reason": null
+    },
+    {
+      "i": 185,
+      "shift_id": 207,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 186,
+      "shift_id": 67,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 22.0,
+      "offers": 3,
+      "escalation_reason": null
+    },
+    {
+      "i": 187,
+      "shift_id": 205,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 188,
+      "shift_id": 173,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 189,
+      "shift_id": 206,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 190,
+      "shift_id": 67,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "pending_approval",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 191,
+      "shift_id": 270,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 3,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 192,
+      "shift_id": 270,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 5,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 193,
+      "shift_id": 200,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 2,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 194,
+      "shift_id": 72,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 48.0,
+      "offers": 5,
+      "escalation_reason": null
+    },
+    {
+      "i": 195,
+      "shift_id": 12,
+      "lead_hours": 1.5,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 4,
+      "escalation_reason": "deadline"
+    },
+    {
+      "i": 196,
+      "shift_id": 129,
+      "lead_hours": 12,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 31.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 197,
+      "shift_id": 234,
+      "lead_hours": 6,
+      "strategy": "baseline",
+      "state": "escalated",
+      "minutes_to_fill": null,
+      "offers": 1,
+      "escalation_reason": "exhausted"
+    },
+    {
+      "i": 198,
+      "shift_id": 126,
+      "lead_hours": 3,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 34.0,
+      "offers": 4,
+      "escalation_reason": null
+    },
+    {
+      "i": 199,
+      "shift_id": 70,
+      "lead_hours": 20,
+      "strategy": "baseline",
+      "state": "filled",
+      "minutes_to_fill": 70.0,
+      "offers": 7,
+      "escalation_reason": null
+    }
+  ]
+}

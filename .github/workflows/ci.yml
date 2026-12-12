@@ -40,6 +40,13 @@ jobs:
       - run: ruff format --check .
       - run: mypy shiftcover
       - run: pytest -q
+      - name: Evals (mock provider, no API calls)
+        run: python -m evals.run --provider mock
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-reports
+          path: backend/evals/reports/mock/
 
   frontend:
     runs-on: ubuntu-latest
