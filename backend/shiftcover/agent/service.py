@@ -315,6 +315,7 @@ def _send_batch(c: Ctx, callout: Callout, agency: Agency) -> int:
         caregiver_ids=[b.caregiver_id for b in batch],
         ranks=[b.rank for b in batch],
     )
+    cancel_jobs(c.session, callout.id, {"wave_timeout"})  # an earlier wave may have ended early
     schedule(
         c.session,
         "wave_timeout",
@@ -334,7 +335,11 @@ def _maybe_schedule_persona(
     if s.twilio_enabled and s.demo_whatsapp_to and cg.id == s.demo_whatsapp_caregiver_id:
         return  # a real person answers for this one
     plan = plan_reply(
-        cg.persona, cg.acceptance_rate, shift.start_at, agency.timezone, f"{c.seed}:{shift.id}:{cg.id}"
+        cg.persona,
+        cg.acceptance_rate,
+        shift.start_at,
+        agency.timezone,
+        f"{c.seed}:{shift.id}:{cg.id}",
     )
     if plan is None:
         return
